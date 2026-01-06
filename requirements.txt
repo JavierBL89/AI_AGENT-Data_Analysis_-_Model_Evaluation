@@ -1,0 +1,12 @@
+langchain==0.3.23
+langchain-community==0.3.16
+wikipedia==1.4.0
+openai==1.77.0
+langchain-openai==0.3.16
+python-dotenv==1.2.1
+langchain-core==0.3.81
+pandas==2.2.3
+numpy==2.2.4
+seaborn==0.13.2
+matplotlib==3.10.1
+scikit-learn==1.6.1
